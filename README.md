@@ -2,7 +2,7 @@
 
 I build desktop tools for Windows and Linux. My recent work covers accessible zoom controls, isolated Linux desktops and 3D interior design.
 
-[LinkedIn](https://www.linkedin.com/in/calinrus-dev/) · [Atelier 3D screenshots and Windows download](https://github.com/calinrus-dev/atelier-3d-showcase)
+[calinrus.com](https://calinrus.com) · [Journal](https://calinrus.com/en/journal) · [LinkedIn](https://www.linkedin.com/in/calinrus-dev/) · [Atelier 3D screenshots and Windows download](https://github.com/calinrus-dev/atelier-3d-showcase)
 
 ## Open source
 
@@ -21,7 +21,11 @@ I build desktop tools for Windows and Linux. My recent work covers accessible zo
   [#26050](https://github.com/bevyengine/bevy/pull/26050) `ReflectDefault` for `Option<T>` ·
   [#26051](https://github.com/bevyengine/bevy/pull/26051) `ViewportNode` resize panic ·
   [#26454](https://github.com/bevyengine/bevy/pull/26454) `warn_once!` for missing viewport images —
-  merged. [#26052](https://github.com/bevyengine/bevy/pull/26052) open.
+  merged.
+  [#26748](https://github.com/bevyengine/bevy/pull/26748) per-camera pathtracer accumulation textures ·
+  [#26749](https://github.com/bevyengine/bevy/pull/26749) queued scene dependency preservation ·
+  [#26750](https://github.com/bevyengine/bevy/pull/26750) nested BSN field patching ·
+  [#26052](https://github.com/bevyengine/bevy/pull/26052) `World::register_resource_with_descriptor` — open.
 - **CapSoftware/Cap**
   [#2911](https://github.com/CapSoftware/Cap/pull/2911) upload health checks and adaptive resolution — open.
 
