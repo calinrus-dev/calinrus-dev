@@ -1,15 +1,23 @@
-# Calin Rus
+![Phoenix video packets and the wireframe of the raven monolith from Malphas Engine](./engines.svg)
 
-I’m building [Phoenix](https://github.com/calinrus-dev/phoenix), an audio and video engine in Mojo and C.
+### [Phoenix](https://github.com/calinrus-dev/phoenix)
 
-An MP4 can store its index at the end of the file. Move it to the front and playback can start while the file is still downloading. The [Phoenix muxer](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/src/phx_io/mp4_mux.mojo#L332-L373) does this without re-encoding either track. The [interop test](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/tests/test_interop.py#L82-L102) checks the box order, decodes both files and compares packet counts.
+An audio and video engine in Mojo and C.
 
-[Malphas Engine](https://github.com/calinrus-dev/malphas-engine) uses Phoenix for audio. Both use [Stolas](https://github.com/calinrus-dev/stolas) for platform code.
+To put the index before the media in an MP4, you need to know how much space the index will take. But the offsets inside it depend on that size. The [writer](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/src/phx_io/mp4_mux.mojo#L332-L373) builds a provisional index, calculates the offsets, then writes the final one.
 
-## Selected work
+[Remux test](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/tests/test_interop.py#L82-L102) · [Audio library](https://github.com/calinrus-dev/phoenix/tree/main/src/phx_audio)
 
-- [Bevy](https://github.com/bevyengine/bevy/pull/26748) · I fixed a bug where two cameras at the same resolution could share path tracing history. [Other merged changes](https://github.com/bevyengine/bevy/pulls?q=is%3Apr+is%3Amerged+author%3Acalinrus-dev)
-- [Agares](https://github.com/calinrus-dev/agares) · An experimental browser engine that renders HTML and CSS and exposes a semantic tree.
-- [Better Magnifier](https://github.com/calinrus-dev/better-magnifier#install-and-start) · I use Windows Magnifier to read code and wanted continuous zoom with a trackpad, wheel or keyboard.
+### [Malphas Engine](https://github.com/calinrus-dev/malphas-engine)
 
-[Projects](https://calinrus.com/en/products) · [Technical journal](https://calinrus.com/en/journal?section=tech) · [dev@calinrus.com](mailto:dev@calinrus.com)
+A game engine in Mojo with a Vulkan renderer.
+
+In the [Python example](https://github.com/calinrus-dev/malphas-engine/blob/3a43f10f53c5a64f8018f37b648a27674cf51ba8/sdk/examples/example_numpy_zerocopy.py#L62-L93), NumPy writes directly to the position columns of 2,048 entities. The test reads a position back through the C API to check that both sides see the same memory.
+
+[Workbench](https://github.com/calinrus-dev/malphas-engine/blob/main/docs/assets/workbench_pbr_sirius.png) · [Scene geometry](https://github.com/calinrus-dev/malphas-engine/blob/main/assets/malphas_sanctum.glb)
+
+Malphas uses Phoenix for audio. Both engines share platform code from [Stolas](https://github.com/calinrus-dev/stolas).
+
+---
+
+[calinrus.com](https://calinrus.com/en/) · [Journal](https://calinrus.com/en/journal?section=tech) · [Email](mailto:dev@calinrus.com)
