@@ -1,4 +1,4 @@
-![Phoenix video packets and the wireframe of the raven monolith from Malphas Engine](./engines.svg)
+![Phoenix video packets and the wireframe of the raven monolith from Malphas](./engines.svg)
 
 ### [Phoenix](https://github.com/calinrus-dev/phoenix)
 
@@ -8,13 +8,13 @@ To put the index before the media in an MP4, you need to know how much space the
 
 [Remux test](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/tests/test_interop.py#L82-L102) · [Audio library](https://github.com/calinrus-dev/phoenix/tree/main/src/phx_audio)
 
-### [Malphas Engine](https://github.com/calinrus-dev/malphas-engine)
+### [Malphas](https://github.com/calinrus-dev/malphas)
 
 A game engine in Mojo with a Vulkan renderer.
 
-In the [Python example](https://github.com/calinrus-dev/malphas-engine/blob/3a43f10f53c5a64f8018f37b648a27674cf51ba8/sdk/examples/example_numpy_zerocopy.py#L62-L93), NumPy writes directly to the position columns of 2,048 entities. The test reads a position back through the C API to check that both sides see the same memory.
+In the [Python example](https://github.com/calinrus-dev/malphas/blob/3a43f10f53c5a64f8018f37b648a27674cf51ba8/sdk/examples/example_numpy_zerocopy.py#L62-L93), NumPy writes directly to the position columns of 2,048 entities. The test reads a position back through the C API to check that both sides see the same memory.
 
-[Workbench](https://github.com/calinrus-dev/malphas-engine/blob/main/docs/assets/workbench_pbr_sirius.png) · [Scene geometry](https://github.com/calinrus-dev/malphas-engine/blob/main/assets/malphas_sanctum.glb)
+[Workbench](https://github.com/calinrus-dev/malphas/blob/main/docs/assets/workbench_pbr_sirius.png) · [Scene geometry](https://github.com/calinrus-dev/malphas/blob/main/assets/malphas_sanctum.glb)
 
 Malphas uses Phoenix for audio. Both engines share platform code from [Stolas](https://github.com/calinrus-dev/stolas).
 
