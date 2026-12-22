@@ -1,23 +1,64 @@
-![Phoenix video packets and the wireframe of the raven monolith from Malphas](./engines.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png" />
+    <img src="assets/header-dark.png" alt="Calin Rus. Audio, video, graphics, desktop" width="100%" />
+  </picture>
+</p>
 
-### [Phoenix](https://github.com/calinrus-dev/phoenix)
+<p align="center">
+  Media and graphics engines in Mojo and C. Desktop software for Windows and Linux.
+</p>
 
-An audio and video engine in Mojo and C.
+<p align="center">
+  <a href="https://calinrus.com/en/">Website</a> ·
+  <a href="https://calinrus.com/en/products">Products</a> ·
+  <a href="https://calinrus.com/en/journal?section=tech">Journal</a> ·
+  <a href="https://www.linkedin.com/in/calinrus-dev/">LinkedIn</a> ·
+  <a href="mailto:dev@calinrus.com">Email</a>
+</p>
 
-To put the index before the media in an MP4, you need to know how much space the index will take. But the offsets inside it depend on that size. The [writer](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/src/phx_io/mp4_mux.mojo#L332-L373) builds a provisional index, calculates the offsets, then writes the final one.
+<a href="https://github.com/calinrus-dev/malphas"><img src="assets/malphas.webp" alt="Malphas Workbench with the Sanctum scene open" width="100%" /></a>
 
-[Remux test](https://github.com/calinrus-dev/phoenix/blob/b874125cb0b27c8c86af3c1e835e11f0c602f54c/tests/test_interop.py#L82-L102) · [Audio library](https://github.com/calinrus-dev/phoenix/tree/main/src/phx_audio)
+**[Malphas](https://github.com/calinrus-dev/malphas)** is a data-oriented game engine with its own editor and a Vulkan 1.3 renderer. Its ECS and physics also build as standalone libraries for C, Python and Rust.
 
-### [Malphas](https://github.com/calinrus-dev/malphas)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/calinrus-dev/phoenix"><img src="assets/phoenix.webp" alt="Curves drawn from the video packets of a Phoenix MP4 test" width="100%" /></a>
+      <br /><strong><a href="https://github.com/calinrus-dev/phoenix">Phoenix</a></strong>
+      <br />Audio and video engine with a CLI to inspect, remux and transcode media.
+      <br /><sub>Mojo · C · CUDA</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/calinrus-dev/vassago"><img src="assets/vassago.webp" alt="Vassago viewer while an agent plays chess in a virtual desktop" width="100%" /></a>
+      <br /><strong><a href="https://github.com/calinrus-dev/vassago">Vassago</a></strong>
+      <br />Isolated Linux desktop that AI agents operate through accessibility controls.
+      <br /><sub>Go · X11 · AT-SPI2</sub>
+    </td>
+  </tr>
+</table>
 
-A game engine in Mojo with a Vulkan renderer.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/calinrus-dev/Atelier-3D"><img src="assets/atelier-3d.webp" alt="Furnished living room in Atelier 3D" width="100%" /></a>
+      <br /><strong><a href="https://github.com/calinrus-dev/Atelier-3D">Atelier 3D</a></strong>
+      <br />Interior design studio for Windows, from floor plans to budgets and renders.
+      <br /><sub>Rust · TypeScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/calinrus-dev/better-magnifier"><img src="assets/better-magnifier.webp" alt="Illustration of the mod's own source code, magnified" width="100%" /></a>
+      <br /><strong><a href="https://github.com/calinrus-dev/better-magnifier">Better Magnifier</a></strong>
+      <br />Continuous zoom for Windows Magnifier by touchpad, wheel or keyboard.
+      <br /><sub>C++ · Windhawk</sub>
+    </td>
+  </tr>
+</table>
 
-In the [Python example](https://github.com/calinrus-dev/malphas/blob/3a43f10f53c5a64f8018f37b648a27674cf51ba8/sdk/examples/example_numpy_zerocopy.py#L62-L93), NumPy writes directly to the position columns of 2,048 entities. The test reads a position back through the C API to check that both sides see the same memory.
+### Also
 
-[Workbench](https://github.com/calinrus-dev/malphas/blob/main/docs/assets/workbench_pbr_sirius.png) · [Scene geometry](https://github.com/calinrus-dev/malphas/blob/main/assets/malphas_sanctum.glb)
-
-Malphas uses Phoenix for audio. Both engines share platform code from [Stolas](https://github.com/calinrus-dev/stolas).
-
----
-
-[calinrus.com](https://calinrus.com/en/) · [Journal](https://calinrus.com/en/journal?section=tech) · [Email](mailto:dev@calinrus.com)
+- [Stolas](https://github.com/calinrus-dev/stolas): C platform layer shared by Malphas and Phoenix
+- [Bevy](https://github.com/bevyengine/bevy/pulls?q=is%3Apr+author%3Acalinrus-dev): upstream work in rendering, ECS and UI
+- [Solari path guiding](https://github.com/calinrus-dev/bevy-solari-rcpg-experiment): closed experiment, with patch and measurements
+- [Agares](https://github.com/calinrus-dev/agares): experimental HTML and CSS renderer
